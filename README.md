@@ -43,6 +43,11 @@ Other scripts:
 Copy it to a laptop, phone, or thumb drive and open it directly — no server, no install.
 Each copy keeps its own separate data, since the storage belongs to the browser.
 
+## Putting it online
+
+See [DEPLOY.md](DEPLOY.md). Short version: it's one static file, so any host works, and it
+can live on a subdomain or subfolder of a domain you already own.
+
 ## Importing a spreadsheet
 
 `sample-inventory.csv` in this repo shows the expected shape. Column names are matched

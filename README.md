@@ -110,6 +110,12 @@ src/
   App.tsx               state, filtering, import/export, theme
 ```
 
+## Social content skills
+
+`.claude/skills/` holds Blotato's writing and posting skills for Claude Code (brand brief, post writer and grader,
+hooks, repurposing, scheduling through Blotato). They load in any Claude Code session opened in this repo. See
+[.claude/skills/README.md](.claude/skills/README.md).
+
 ## Ideas for later
 
 - Multiple photos per item, front and back

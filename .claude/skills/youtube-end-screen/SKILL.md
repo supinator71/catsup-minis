@@ -34,12 +34,16 @@ These two can still *have* their own end screen or Related video pointing somewh
 | Topic | Title | ID | Length |
 |---|---|---|---|
 | Miniatures | What's Under Miniatur Wunderland? Behind the Scenes + What's New Since 2018 | `rlh7223JK_k` | 4:10 |
+| Mini Myths | Is ANYTHING Real at Miniatur Wunderland? 6 Myths Busted! | `7wQIdZjBRtk` | long-form |
 | RC, toys, drones | Is This $10 Temu Drift Car Any Good? Unboxing + First Drive | `OIUMmhtNrns` | 3:36 |
 
 **How to pick the target:**
 
 1. Always use "Choose specific video". Never use "Best for viewer": on 2026-12-07 it put a banned truck video on the drift car end screen.
 2. Use the newest approved long-form video in the same topic. If that is the video being edited, use the other topic's video.
+   - Mini Myths Shorts (titles like "Is that a real...?" or "Mini Myths #") link to 6 Myths Busted, the long-form compilation of #1-6. The user's production rules ask for this.
+   - The Wunderland behind-the-scenes video and 6 Myths Busted link to each other.
+   - Other miniature videos link to the Wunderland behind-the-scenes video.
 3. Link long-form to long-form. Only long-form watch hours count toward the YouTube Partner Program. A Short as the target sends viewers out of long-form.
 4. With no topic match, use the miniatures video. That's the strongest category: as of 2026-12-03, miniature Shorts averaged about 1,400 YouTube views each, against about 950 for toys and drones.
 
